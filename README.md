@@ -152,5 +152,5 @@ OPENWEATHER_API_KEY=sua_chave_openweather
 }
 ```
 
-
-
+## Link do github
+https://github.com/jocasousa/ava2-clinica-inteligente
